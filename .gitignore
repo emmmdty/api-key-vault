@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+build/
+dist/
+vault.bin
+vault.bin.bak
+vault_error.log
+Thumbs.db
